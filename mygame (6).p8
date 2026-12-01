@@ -45,7 +45,7 @@ function _update()
     player.flip_x = false
   end
 
-  -- jump on spacebar / o button (btnp(4)) when grounded
+  -- jump on z / o button (btnp(4)) when grounded
   if btnp(4) and player.grounded then
     player.vy = player.jump_force
     player.grounded = false
